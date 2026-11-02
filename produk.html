@@ -1,95 +1,119 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Katalog Produk & Portofolio - Poliban Digicraft Studio</title>
     <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
     <!-- Bagian Kepala Halaman (Header & Navigasi)-->
-     <header>
+    <header>
         <div class="container">
             <h1>Poliban Digicraft Studio</h1>
             <p>Solusi Transformasi Bisnis Digital Anda di Banjarmasin</p>
             <nav>
-                <a href="biodata.html">Tentang Founder</a> | 
+                <a href="biodata.html">Tentang Founder</a> |
                 <a href="produk.html" class="active">Katalog Jasa & Paket Harga</a> |
-                <a href="kontak.html">Kontak & Pemesanan</a> 
+                <a href="kontak.html">Kontak & Pemesanan</a>
             </nav>
         </div>
-     </header>
+    </header>
 
-     <main class="container">
-<section class="section">
-    <h2 class="section-title">Portofolio & Karya Unggulan Kami</h2>
-    <p class="section-subtitle">Beberapa proyek digital yang telah kami selesaikan untuk klien UMKM lokal</p>
+    <main class="container">
+        <section class="section">
+            <h2 class="section-title">Portofolio & Karya Unggulan Kami</h2>
+            <p class="section-subtitle">Beberapa proyek digital yang telah kami selesaikan untuk klien UMKM lokal</p>
 
-    <!--Menampilkan Gambar Mockup (Gunakan gambar yang ada di folder 
-    komputer Anda)-->
-    <p>
-    <img src="gambar/fotomockup.jpg" alt="Mockup Desain Landing Page Agensi" width="450">
-    <br>
-    <em>Gambar 1: Desain Landing Page Responsif untuk UMKM Lokal</em>
-    </p>
-    <!--Menampilkan video Youtube Profil Agensi-->
-    <h3>Video Bisnis Kami: </h3>
-    <p>
-    <iframe width="560" height="315" src="https://www.youtube.com/embed/UExds0bbfcw?si=wd5kNhAYqQauxFbL" 
-    title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; 
-    encrypted-media; gyroscope; picture-in-picture; web-share" 
-    referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-    </p>
-</section>
-<hr>
-<section>
-    <h2>Paket Layanan & Harga Jasa Kreatif</h2>
-    <p>Pilih paket layanan terbaik sesuai kebutuhan bisnis digital Anda</p>
+            <div class="card-grid">
+                <article class="card">
+                    <img src="gambar/fotomockup.jpg" alt="Mockup Desain Landing Page Agensi" class="card-img">
+                    <div class="card-body">
+                        <h3 class="card-title">Landing Page UMKM Lokal</h3>
+                        <p class="card-text">Desain Landing Page Responsif untuk UMKM Lokal</p>
+                    </div>
+                </article>
+                <article class="card">
+                    <div class="video-container">
+                        <iframe src="https://www.youtube.com/embed/UExds0bbfcw?si=wd5kNhAYqQauxFbL"
+                            title="YouTube video player" allowfullscreen></iframe>
+                    </div>
+                    <div class="card-body">
+                        <h3 class="card-title">Video Profil Bisnis</h3>
+                        <p class="card-text">Saksikan video Pengenalan profil studio dan alur kerja
+                            profesional tim kreatif kami</p>
+                    </div>
+                </article>
+            </div>
+        </section>
 
-    <table border="1" cellpadding="8" cellspacing="0">
-        <thead>
-            <tr bgcolor="#008080">
-                <!--Judul Tabel Menggunakan Colspan agar memanjang di 4 kolom-->
-                <th colspan="4"><font color="white">DAFTAR HARGA JASA DIGITAL</font></th>
-            </tr>
-            <tr>
-                <th>kategori Layanan</th>
-                <th>Nama Paket</th>
-                <th>Fasilitas Utama</th>
-                <th>Estimasi Biaya</th>
-            </tr>
-        </thead>
-        <tbody>
-            <tr>
-                <!--Kategori Web Menggabungkan 2 Baris Vertikal Menggunakan Rowspan-->
-                <td rowspan="2"><b>Desain & Web</b></td>
-                <td>Landing Page Silver</td>
-                <td>1 Halaman, Kontak Form, Integritas Chat</td>
-                <td>Rp 1.500.000</td>
-            </tr>
-            <tr>
-                <td>Website Bisnis Gold</td>
-                <td>5 Halaman, SEO Dasar, Galeri Produk Dinamis</td>
-                <td>Rp 3.500.000</td>
-            </tr>
-            <tr>
-                <td rowspan="2"><b>Content creator</b></td>
-                <td>Sosmed Bronze</td>
-                <td>12 Konten Feed, Copywriting Dasar</td>
-                <td>Rp 1.000.000</td>
-            </tr>
-            <tr>
-               <td>Sosmed Premium</td>
-                <td>30 Konten Feed + reels, Riset Hastag, Admin Sosmed</td>
-                <td>Rp 2.500.000</td> 
-            </tr>
-        </tbody>
-    </table>
-</section>
-</main>
-<footer>
-        <hr>
+        <section class="section">
+            <h2 class="section-title">Paket Layanan & Harga Jasa Kreatif</h2>
+            <p class="section-subtitle">Pilih paket layanan terbaik sesuai kebutuhan bisnis digital Anda</p>
+
+            <div class="card-grid">
+                <article class="card pricing-card">
+                    <div class="card-body">
+                        <span class="badge">Web Development</span>
+                        <h3 class="card-title">Landing Page Silver</h3>
+                        <p class="card-price">Rp 1.500.000</p>
+                        <ul class="card-features">
+                            <li>1. Halaman Web Responsif</li>
+                            <li>Formulir Kontak Pemesanan</li>
+                            <li>Integritas Chat Whatsapp</li>
+                        </ul>
+                        <a href="kontak.html" class="btn-primary">Pesan Paket</a>
+                    </div>
+                </article>
+                <article class="card pricing-card featured">
+                    <div class="card-body">
+                        <span class="badge badge-featured">Web Development</span>
+                        <h3 class="card-title">Website Bisnis Gold</h3>
+                        <p class="card-price">Rp 3.500.000</p>
+                        <ul class="card-features">
+                            <li>5. Halaman Web Lengkap</li>
+                            <li>Optimalisasi SEO</li>
+                            <li>Galeri Produk Dinamis</li>
+                        </ul>
+                        <a href="kontak.html" class="btn-primary">Pesan Paket</a>
+                    </div>
+                </article>
+                <article class="card pricing-card">
+                    <div class="card-body">
+                        <span class="badge">Content creator</span>
+                        <h3 class="card-title">Sosmed Bronze</h3>
+                        <p class="card-price">Rp 1.000.000</p>
+                        <ul class="card-features">
+                            <li>12 Konten Feed</li>
+                            <li>Copywriting Dasar</li>
+                        </ul>
+                        <a href="kontak.html" class="btn-primary">Pesan Paket</a>
+                    </div>
+                </article>
+                <article class="card pricing-card">
+                    <div class="card-body">
+                        <span class="badge">Content creator</span>
+                        <h3 class="card-title">Sosmed Premium</h3>
+                        <p class="card-price">Rp 2.500.000</p>
+                        <ul class="card-features">
+                            <li>30 Konten Feed + reels</li>
+                            <li>Riset Hastag & Admin Sosmed</li>
+                            <li>Admin Kelola Sosmed</li>
+                        </ul>
+                        <a href="kontak.html" class="btn-primary">Pesan Paket</a>
+                    </div>
+                </article>
+            </div>
+
+        </section>
+    </main>
+    <footer>
+        <div class="container">
         <p align="center">&copy; 2026 Poliban Digicraft Studio - Hak Cipta Dilindungi Undang-Undang.</p>
-     </footer>
+        </div>
+    </footer>
 </body>
+
 </html>
