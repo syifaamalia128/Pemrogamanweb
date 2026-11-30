@@ -18,7 +18,7 @@ function pesanPaket(namaPaket, harga) {
 }
 
 // 2. Fungsi Simulasi Hitung Estimasi Biaya 
-function hitungestimasi() {
+function hitungEstimasi() {
     let paketSelect = document.getElementById("pilihan-paket");
     let addonSelect = document.getElementById("layanan-tambahan");
     let hasilText = document.getElementById("hasil-estimasi");
@@ -58,8 +58,8 @@ function tambahInputLink() {
 
     // 3. Masukkan template HTML untuk inputan baru beserta tombol hapus
     divBaru.innerHTML = `
-    <input type="url" name="referensi_link[]" placeholder="https://contoh-website-acuan-$ {jumlahLink}.com" class="input-dynamic">
-    <button type="button" class="btn-hapus" onclick="hapusInputLink ('$ {divBaru.id} ')">Hapus</button>
+    <input type="url" name="referensi_link[]" placeholder="https://contoh-website-acuan-${jumlahLink}.com" class="input-dynamic">
+    <button type="button" class="btn-hapus" onclick="hapusInputLink ('${divBaru.id}')">Hapus</button>
     `;
 
     // 4. Sisipkan elemen baru ke dalam container DOM 
