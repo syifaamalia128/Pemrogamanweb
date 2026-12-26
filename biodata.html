@@ -4,6 +4,167 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Biodata saya</title>
+
+    <style>
+/* Mengatur seluruh halaman */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #F4F7F6;
+    color: #1A252C;
+    width: 100%;
+    margin: 0;
+    line-height: 1.6;
+}
+
+/* Mengatur header */ 
+header {
+    background-color: #008080;
+    color: #ffffff;
+    padding: 5px 25px;
+    text-align: center;
+    border-radius: 0;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+/* Mengatur judul header */
+header h1 {
+    font-size: 28px;
+    margin: 0 0 5px 0;
+}
+
+/* Mengatur tulisan deskripsi */
+header p {
+    background-color: transparent;
+    color: #ffffff;
+    padding: 0;
+    margin: 5px 0;
+}
+
+/* Mengatur navigasi */
+nav {
+    margin-top: 5px;
+}
+
+nav a {
+    color: #ffffff;
+    text-decoration: none;
+    padding: 8px 12px;
+    margin: 0 5px;
+    border-radius: 4px;
+}
+
+/* Efek navigasi */
+nav a:hover {
+    background-color: #005A5A;
+}
+
+/* Mengatur judul Curriculum Vitae */
+body > h1 {
+    color: #005A5A;
+    text-align: center;
+    margin: 25px 0;
+}
+
+/* Mengatur foto biodata */ 
+img {
+    display: block;
+    width: 200px;
+    height: 200px;
+    margin: 20px auto;
+    border: none;
+    border-radius: 8px;
+    transition: var(--transition-fast);
+}
+
+/* Mengatur judul bagian biodata */
+h2 {
+    color: #005A5A;
+    margin-top: 25px;
+    margin-bottom: 10px;
+}
+
+/* Mengatur paragraf */
+p {
+    background-color: #ffffff;
+    color: #1A252C;
+    padding: 10px;
+    margin-bottom: 10px;
+    border-radius: 5px;
+}
+
+/* Mengatur paragraf pada header */ 
+header p {
+    background-color: transparent;
+    color: #ffffff;
+    padding: 0;
+}
+
+/* Mengatur informasi diri */
+.info-diri {
+    background-color: #ffffff;
+    padding: 10px;
+    border-radius: 5px;
+    margin-bottom: 20px;
+}
+
+.info-diri p {
+    background-color: transparent;
+    margin: 0;
+    padding: 8px 0;
+}
+
+.info-diri,
+.bagian-cv {
+    width: 90%;
+    margin: 20px auto;
+}
+
+/* Mengatur bagian isi CV */
+.bagian-cv {
+    background-color: #ffffff;
+    padding: 10px;
+    border-radius: 5px;
+    margin-bottom: 20px;
+}
+
+.bagian-cv p {
+    background-color: transparent;
+    margin: 0;
+    padding: 5px 0;
+}
+
+/* Mengatur garis pembatas */  
+hr {
+    border: none;
+    margin: 20px 0;
+}
+
+/* Mengatur footer */
+footer {
+    background-color: #1A252C;
+    color: #ffffff;
+    text-align: center;
+    padding: 8px;
+    margin-top: 30px;
+    border-radius: 10px;
+}
+
+/* Mengatur hr pada footer */
+footer hr {
+    margin: 0;
+    border: none;
+}
+
+/* Mengatur paragraf pada footer */ 
+footer p {
+    background-color: transparent;
+    color: #ffffff;
+    padding: 0;
+    margin: 0;
+}
+
+
+</style>
 </head>
 <body>
 
@@ -13,37 +174,54 @@
         <p>Solusi Transformasi Bisnis Digital Anda di Banjarmasin</p>
         <nav>
             <a href="biodata.html"><b>Tentang Founder</b></a> | 
-            <a href="produk.html">Katalog Jasa & Paket Harga</a> |
+            <a href="index.html">Katalog Jasa & Paket Harga</a> |
             <a href="kontak.html">Kontak & Pemesanan</a> 
         </nav>
         <hr>
      </header>
 
     <h1 align="center">Curiculum Vitae</h1>
+
+    <o1></o1>
+    <img src="gambar/foto.jpg" width="200" height="200" alt="pas foto"> 
+
+    <div class="info-diri">
     <p>Syifa Amalia Ikhsan</p>
-    <p>+6287846779346</p>
+    <p>+6280000000000</p>
     <p>Banjarmasin, Indonesia</p>
+    </div>
 
-    <o1</o1>
-    <img src="gambar/foto.jpg" width="200" height="200" alt="pas foto"> <hr>
-
+<div class="bagian-cv">
 <p><b>PROFIL</b></p>
 <P>Mahasiswa D4 Bisnis Digital yang memiliki ketertarikan pada bidang bisnis, digital marketing, dan teknologi. <br>
 Memiliki kemauan untuk belajar, berkerja dalam tim, serta mengembangkan kemampuan 
-dan mendapatkan pengalaman baru di bidang bisnis digital</P> <hr>
+dan mendapatkan pengalaman baru di bidang bisnis digital</P> 
+</div>
+
+<div class="bagian-cv">
 <p><b>PENGALAMAN</b></p>
 <P><B>Analisis kebiasaan nongkrong dan minat menabung mahasiswa <br> Tugas mata kuliah statistika (2026)</B> </P>
 <p>- Membuat diagram batang berdasarkan data pada variable pertama <br>
-    - Berkontribusi dalam penyusunan laporan bersama anggota kelompok</p> <hr>
+    - Berkontribusi dalam penyusunan laporan bersama anggota kelompok</p>
+</div>
+
+<div class="bagian-cv">
 <p><b>PENDIDIKAN</b></p>
 <p>- Politeknik Negeri Banjarmasin, D4 Bisnis Digital (2025-sekarang) <br>
-- SMA Negeri 3 Banjarmasin, jurusan IPA (2022-2025)</p> <hr>
-<p><b>BAHASA</b></p>
-<P>- Indonesia <br>
-    - Inggris</P> <hr>
-<p><b>KEMAMPUAN</b></p>
-<P>- Kemauan untuk bekerja dalam tim <br> 
-- Kemauan untuk belajar</P>
+- SMA Negeri 3 Banjarmasin, jurusan IPA (2022-2025)</p>
+</div>
+
+<div class="bagian-cv">
+    <p><b>BAHASA</b></p>
+    <P>- Indonesia <br>
+        - Inggris</P> 
+</div>
+
+<div class="bagian-cv">
+    <p><b>KEMAMPUAN</b></p>
+    <P>- Kemauan untuk bekerja dalam tim <br> 
+    - Kemauan untuk belajar</P>
+</div>
 
  <footer>
         <hr>
